@@ -1,0 +1,59 @@
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1f2933;
+  background: #f4f6f8;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.container { max-width: 1000px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { margin: 0 0 4px; }
+h2 { margin: 0 0 12px; font-size: 1.1rem; }
+.subtitle, .muted { color: #667085; }
+
+.card {
+  background: #fff;
+  border: 1px solid #dde3ea;
+  border-radius: 10px;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 12px; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 0.85rem; font-weight: 600; }
+
+input, select, textarea, button {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid #c4ccd6;
+  border-radius: 6px;
+  background: #fff;
+}
+textarea { resize: vertical; font-weight: 400; }
+input, textarea { font-weight: 400; }
+button { cursor: pointer; }
+button:hover { background: #eef2f6; }
+button.primary { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
+button.primary:hover { background: #1e40af; }
+button.danger { color: #b42318; border-color: #f0b8b3; }
+
+.actions { display: flex; gap: 8px; margin-top: 12px; }
+.toolbar { display: flex; gap: 8px; margin-bottom: 12px; }
+.toolbar input { flex: 1; }
+
+.error { background: #fef3f2; color: #b42318; border: 1px solid #f0b8b3; padding: 10px 12px; border-radius: 6px; margin-top: 16px; }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #eaeef2; vertical-align: top; }
+th { font-size: 0.8rem; text-transform: uppercase; color: #667085; }
+.note { font-size: 0.8rem; color: #667085; margin-top: 2px; max-width: 280px; }
+.row-actions { display: flex; gap: 6px; }
+
+.badge { border-radius: 999px; padding: 4px 8px; font-size: 0.8rem; font-weight: 600; }
+.badge.wishlist { background: #f2f4f7; }
+.badge.applied { background: #eff4ff; color: #1d4ed8; }
+.badge.interview { background: #fffaeb; color: #b54708; }
+.badge.offer { background: #ecfdf3; color: #067647; }
+.badge.rejected { background: #fef3f2; color: #b42318; }
